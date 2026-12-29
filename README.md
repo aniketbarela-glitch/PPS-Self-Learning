@@ -20,14 +20,14 @@ Understand Git and GitHub version control.
 🛠️ Technologies Used
 C Programming
 Git
-GitHub : 
+GitHub : https://github.com/aniketbarela-glitch/PPS-Self-Learning/tree/main
 AI-assisted debugging
 
 
 Programming Through Problem Solving (PPS) - Self Learning Module
 
-Submitted by: Ayush Milind Petkar
-Roll No.: 95
+Submitted by: Aniket Anil Barela
+Roll No.: 75
 Course Name: Programming Through Problem Solving (PPS) 
 Branch/Department: CSE F.Y (A)
 Academic Year: 2026-2027
